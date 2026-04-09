@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>James Hartridge | CS @ Tulane</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body>
+
+  <!-- ───────────── NAV ───────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">JH</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ───────────── HERO ───────────── -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-greeting">Hi, I'm</p>
+        <h1 class="hero-name">James Hartridge</h1>
+        <h2 class="hero-role">Computer Science Student</h2>
+        <p class="hero-tagline">
+          Building data-driven solutions &amp; digital experiences&nbsp;@&nbsp;Tulane University
+        </p>
+        <div class="hero-btns">
+          <a href="#experience" class="btn btn-solid">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://www.linkedin.com/in/james-hartridge-TU" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:jhartridge@tulane.edu" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="tel:+19016287085" aria-label="Phone">
+            <i class="fas fa-phone"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-ring">
+          <img src="images/profile.jpg" alt="James Hartridge" class="hero-photo" />
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ───────────── ABOUT ───────────── -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-heading">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a first-year Computer Science student at Tulane University's School of Science
+            and Engineering, maintaining a 4.0 GPA and a Dean's List standing. I'm passionate
+            about data science, interactive visualization, and leveraging technology to solve
+            real-world problems.
+          </p>
+          <p>
+            As a Data Research Intern at the Tulane Connally Alexander Institute for Data Science,
+            I build live visualization platforms, architect custom databases, and deliver
+            multidisciplinary research for faculty stakeholders — all within an Agile/Scrum
+            framework.
+          </p>
+          <p>
+            Outside the lab, I'm dedicated to community service and leadership — from leading
+            fundraising campaigns for St. Jude to volunteering at food kitchens and local
+            libraries across Memphis.
+          </p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <span class="stat-num">4.0</span>
+            <span class="stat-label">GPA</span>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-num">1,400+</span>
+            <span class="stat-label">Data Points Rendered</span>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-num">$2,500+</span>
+            <span class="stat-label">Fundraising Led</span>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-num">5+</span>
+            <span class="stat-label">Orgs Served</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── EDUCATION ───────────── -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <h2 class="section-heading">Education</h2>
+      <div class="edu-card reveal">
+        <div class="edu-badge">TU</div>
+        <div class="edu-body">
+          <h3>Tulane University</h3>
+          <p class="edu-sub">School of Science and Engineering &mdash; New Orleans, LA</p>
+          <p class="edu-degree">B.S. Computer Science &nbsp;|&nbsp; Expected May 2029</p>
+          <div class="badge-row">
+            <span class="badge gold">GPA: 4.0</span>
+            <span class="badge blue">Dean's List</span>
+            <span class="badge green">Merit Scholarship &mdash; $20,000</span>
+          </div>
+          <div class="coursework">
+            <h4>Relevant Coursework</h4>
+            <div class="tag-row">
+              <span class="tag">Linear Algebra</span>
+              <span class="tag">Data Visualization</span>
+              <span class="tag">AI Tools</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── EXPERIENCE ───────────── -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 class="section-heading">Work Experience</h2>
+      <div class="timeline">
+
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <h3>Data Research Intern</h3>
+                <p class="tl-org">Tulane Connally Alexander Institute for Data Science</p>
+              </div>
+              <div class="tl-meta">
+                <span><i class="fas fa-map-marker-alt"></i> New Orleans, LA</span>
+                <span><i class="fas fa-calendar"></i> Jan 2026 – May 2026</span>
+              </div>
+            </div>
+            <ul class="tl-bullets">
+              <li>Built a custom data parser and GUI for a live data visualization platform using HTML, CSS, and JavaScript, rendering over 1,400 data points and enabling intuitive filtering.</li>
+              <li>Architected multiple databases with custom post types and taxonomies, optimizing site structure to enhance UX and drive traffic.</li>
+              <li>Developed digital scholarship projects — websites, interactive visualizations, and social media content — using Excel, WordPress, Canva, and Python.</li>
+              <li>Delivered multidisciplinary, data-driven research for Tulane faculty applying collaborative and ethics-centered methodologies.</li>
+              <li>Collaborated in an Agile/Scrum framework with weekly sprint reviews across multiple workstreams.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">HTML/CSS/JS</span>
+              <span class="tag">Python</span>
+              <span class="tag">WordPress</span>
+              <span class="tag">Data Visualization</span>
+              <span class="tag">Agile/Scrum</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <h3>Library Assistant</h3>
+                <p class="tl-org">Memphis Shelby County Schools Internship</p>
+              </div>
+              <div class="tl-meta">
+                <span><i class="fas fa-map-marker-alt"></i> Memphis, TN</span>
+                <span><i class="fas fa-calendar"></i> Jan 2024 – Apr 2024</span>
+              </div>
+            </div>
+            <ul class="tl-bullets">
+              <li>Assisted in the organization, development, and testing of software used by multiple libraries for book search.</li>
+              <li>Strengthened teamwork, communication, time management, and customer service skills.</li>
+              <li>Organized community events including a toy and book drive, providing feedback on program execution.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── LEADERSHIP ───────────── -->
+  <section id="leadership" class="section section-alt">
+    <div class="container">
+      <h2 class="section-heading">Leadership &amp; Volunteer</h2>
+      <div class="leadership-grid">
+
+        <div class="lcard reveal">
+          <div class="lcard-icon"><i class="fas fa-ribbon"></i></div>
+          <h3>Team Leader</h3>
+          <p class="lcard-org">St. Jude Leadership Society</p>
+          <p class="lcard-date">Jan 2023 – Jul 2023 &bull; Memphis, TN</p>
+          <ul>
+            <li>Led a team of 5 and raised over $2,500 in a fundraising campaign.</li>
+            <li>Participated in the St. Jude NextGen Experience Conference.</li>
+          </ul>
+        </div>
+
+        <div class="lcard reveal">
+          <div class="lcard-icon"><i class="fas fa-hands-helping"></i></div>
+          <h3>Volunteer</h3>
+          <p class="lcard-org">Memphis Union Mission</p>
+          <p class="lcard-date">Dec 2022 – May 2025 &bull; Memphis, TN</p>
+          <ul>
+            <li>Volunteered at community campaigns including food kitchens run by New Beginnings Church.</li>
+            <li>Served meals for the homeless and created &amp; donated toiletry kits.</li>
+          </ul>
+        </div>
+
+        <div class="lcard reveal">
+          <div class="lcard-icon"><i class="fas fa-book-open"></i></div>
+          <h3>Library Assistant Volunteer</h3>
+          <p class="lcard-org">Officer Geoffery Redd Library</p>
+          <p class="lcard-date">Apr 2024 – Jan 2025 &bull; Memphis, TN</p>
+          <ul>
+            <li>Greeted and assisted library customers with navigating resources.</li>
+            <li>Organized bookshelves and maintained library inventory.</li>
+          </ul>
+        </div>
+
+        <div class="lcard reveal">
+          <div class="lcard-icon"><i class="fas fa-utensils"></i></div>
+          <h3>Volunteer Team Leader</h3>
+          <p class="lcard-org">First United Methodist Church</p>
+          <p class="lcard-date">Jan 2020 – Jan 2021 &bull; Memphis, TN</p>
+          <ul>
+            <li>Led a volunteer team and created a hot food station for the community.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── SKILLS ───────────── -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-heading">Skills</h2>
+      <div class="skills-grid">
+
+        <div class="skill-category reveal">
+          <h3><i class="fas fa-code"></i> Technical</h3>
+          <div class="tag-row">
+            <span class="skill-tag primary">Python</span>
+            <span class="skill-tag primary">JavaScript</span>
+            <span class="skill-tag primary">HTML</span>
+            <span class="skill-tag primary">CSS</span>
+            <span class="skill-tag primary">GitHub</span>
+            <span class="skill-tag secondary">Database Design</span>
+            <span class="skill-tag secondary">Data Cleaning</span>
+            <span class="skill-tag secondary">Data Engineering</span>
+            <span class="skill-tag secondary">Data Visualization</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <h3><i class="fas fa-tools"></i> Tools &amp; Platforms</h3>
+          <div class="tag-row">
+            <span class="skill-tag green">WordPress</span>
+            <span class="skill-tag green">Tableau</span>
+            <span class="skill-tag green">Canva</span>
+            <span class="skill-tag green">Excel</span>
+            <span class="skill-tag green">PowerPoint</span>
+            <span class="skill-tag green">Word</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <h3><i class="fas fa-project-diagram"></i> Methodologies</h3>
+          <div class="tag-row">
+            <span class="skill-tag purple">Agile / Scrum</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <h3><i class="fas fa-star"></i> Soft Skills</h3>
+          <div class="tag-row">
+            <span class="skill-tag orange">Team Leadership</span>
+            <span class="skill-tag orange">Time Management</span>
+            <span class="skill-tag orange">Customer Service</span>
+            <span class="skill-tag orange">Communication</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── CONTACT ───────────── -->
+  <section id="contact" class="section section-dark">
+    <div class="container">
+      <h2 class="section-heading light">Get In Touch</h2>
+      <p class="contact-sub">
+        I'm open to internships, research opportunities, and collaborations. Let's connect!
+      </p>
+      <div class="contact-row">
+        <a href="mailto:jhartridge@tulane.edu" class="contact-card">
+          <i class="fas fa-envelope"></i>
+          <span>jhartridge@tulane.edu</span>
+        </a>
+        <a href="tel:+19016287085" class="contact-card">
+          <i class="fas fa-phone"></i>
+          <span>901.628.7085</span>
+        </a>
+        <a href="https://www.linkedin.com/in/james-hartridge-TU" target="_blank" rel="noopener" class="contact-card">
+          <i class="fab fa-linkedin-in"></i>
+          <span>LinkedIn Profile</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── FOOTER ───────────── -->
+  <footer class="footer">
+    <p>
+      &copy; 2025 James Hartridge &mdash; Built with HTML, CSS &amp; JavaScript
+    </p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
