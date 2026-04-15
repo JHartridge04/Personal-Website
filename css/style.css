@@ -670,6 +670,135 @@ ul { list-style: none; }
 .skill-tag.orange   { background: #ffedd5; color: #9a3412; }
 
 /* ─────────────────────────────────────────
+   PROJECTS
+───────────────────────────────────────── */
+.proj-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  box-shadow: var(--shadow-sm);
+  max-width: 900px;
+  margin-inline: auto;
+  transition: box-shadow var(--transition), transform var(--transition);
+}
+.proj-card:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+
+.proj-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.proj-header h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--dark);
+}
+.proj-role {
+  color: var(--primary);
+  font-size: .875rem;
+  font-weight: 600;
+  margin-top: .2rem;
+}
+
+.proj-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: .25rem;
+  text-align: right;
+}
+.proj-meta span {
+  font-size: .78rem;
+  color: var(--muted);
+}
+.proj-meta i { margin-right: .3rem; }
+
+.proj-desc {
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.proj-bullets {
+  list-style: disc;
+  padding-left: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+.proj-bullets li {
+  color: var(--muted);
+  font-size: .9rem;
+  margin-bottom: .45rem;
+  line-height: 1.6;
+}
+
+.proj-screenshots {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.proj-screenshot-placeholder {
+  aspect-ratio: 16 / 9;
+  background: var(--light-2);
+  border: 2px dashed var(--border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: .78rem;
+  gap: .4rem;
+}
+.proj-screenshot-placeholder i {
+  font-size: 1.5rem;
+  opacity: .35;
+}
+
+.proj-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.proj-btns {
+  display: flex;
+  gap: .75rem;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+/* Light-background outline button (for use on white/light cards) */
+.btn-outline-dark {
+  background: transparent;
+  color: var(--dark);
+  border: 2px solid var(--border);
+  transition: border-color var(--transition), color var(--transition), transform var(--transition);
+}
+.btn-outline-dark:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+@media (max-width: 768px) {
+  .proj-screenshots { grid-template-columns: 1fr 1fr; }
+  .proj-footer { flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 480px) {
+  .proj-screenshots { grid-template-columns: 1fr; }
+}
+
+/* ─────────────────────────────────────────
    CONTACT
 ───────────────────────────────────────── */
 .contact-sub {
