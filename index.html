@@ -104,11 +104,11 @@
             <span class="stat-label">Data Points Rendered</span>
           </div>
           <div class="stat-card reveal">
-            <span class="stat-num">4</span>
+            <span class="stat-num">14+</span>
             <span class="stat-label">AI Features Shipped</span>
           </div>
           <div class="stat-card reveal">
-            <span class="stat-num">3</span>
+            <span class="stat-num">5+</span>
             <span class="stat-label">AI APIs Integrated</span>
           </div>
         </div>
@@ -209,6 +209,72 @@
   <section id="projects" class="section section-alt">
     <div class="container">
       <h2 class="section-heading">Projects</h2>
+
+      <div class="proj-card reveal">
+        <div class="proj-header">
+          <div>
+            <h3>No Stylist</h3>
+            <p class="proj-role">Designer &amp; Engineer &bull; Solo Project</p>
+          </div>
+          <div class="proj-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Remote</span>
+            <span><i class="fas fa-calendar"></i> Apr 2026</span>
+          </div>
+        </div>
+
+        <p class="proj-desc">
+          A solo-built full-stack AI personal style assistant — upload outfit photos for
+          vision-based AI analysis, manage a wardrobe with AI auto-tagging, and get dynamic
+          shoppable product recommendations. Deployed to production via Vercel and Render.
+        </p>
+
+        <ul class="proj-bullets">
+          <li>Solo-built and deployed a production full-stack React + Flask app integrating Anthropic Claude vision, RapidAPI Google Shopping, and Supabase with row-level security policies on every user-scoped table.</li>
+          <li>Designed multi-step AI pipelines orchestrating up to four Claude calls per request (search query generation, product annotation, outfit construction) with per-analysis caching, image compression for the 5MB vision-API limit, and non-fatal graceful degradation across every external service.</li>
+          <li>Implemented a per-request Supabase client pattern that propagates user JWTs through every database query so RLS policies evaluate as the authenticated user, eliminating cross-user data exposure under backend bugs.</li>
+          <li>Shipped 10+ features including outfit analysis, wardrobe management with AI tagging, style audit, outfit comparison, generate-a-look, and build-outfit-around-an-item with shoppable gap fills.</li>
+          <li>Authored 50+ pytest backend tests covering auth, AI service mocking, RLS scoping, and failure paths; built a custom utilitarian design system using Claude Design with direct handoff to Claude Code for production implementation.</li>
+        </ul>
+
+        <div class="proj-screenshots">
+          <a href="images/no-stylist-landing.png" target="_blank" rel="noopener" class="proj-screenshot-link">
+            <img src="images/no-stylist-landing.png" alt="No Stylist landing page" class="proj-screenshot" />
+            <span class="proj-screenshot-caption">Landing Page</span>
+          </a>
+          <a href="images/no-stylist-analysis.png" target="_blank" rel="noopener" class="proj-screenshot-link">
+            <img src="images/no-stylist-analysis.png" alt="AI style analysis result" class="proj-screenshot" />
+            <span class="proj-screenshot-caption">AI Style Analysis</span>
+          </a>
+          <a href="images/no-stylist-audit.png" target="_blank" rel="noopener" class="proj-screenshot-link">
+            <img src="images/no-stylist-audit.png" alt="Wardrobe style audit" class="proj-screenshot" />
+            <span class="proj-screenshot-caption">Wardrobe Style Audit</span>
+          </a>
+        </div>
+
+        <div class="proj-footer">
+          <div class="tag-row">
+            <span class="tag">React</span>
+            <span class="tag">Python</span>
+            <span class="tag">Flask</span>
+            <span class="tag">Supabase</span>
+            <span class="tag">Anthropic Claude API</span>
+            <span class="tag">RapidAPI</span>
+            <span class="tag">Vercel</span>
+            <span class="tag">Render</span>
+            <span class="tag">pytest</span>
+            <span class="tag">Claude Code</span>
+            <span class="tag">Claude Design</span>
+          </div>
+          <div class="proj-btns">
+            <a href="https://no-stylist.vercel.app" target="_blank" rel="noopener" class="btn btn-solid">
+              <i class="fas fa-external-link-alt"></i> Live Demo
+            </a>
+            <a href="https://github.com/JHartridge04/2150-Indiviual-Project" target="_blank" rel="noopener" class="btn btn-outline-dark">
+              <i class="fab fa-github"></i> GitHub Repo
+            </a>
+          </div>
+        </div>
+      </div>
 
       <div class="proj-card reveal">
         <div class="proj-header">
